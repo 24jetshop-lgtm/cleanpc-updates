@@ -1,11 +1,11 @@
 {
-  "version": "18.31.0.0",
+  "version": "18.33.0.0",
   "notes": [
-    "New look: calmer, smoother and easier to read, with colour icons and gentle motion.",
-    "New Privacy Clean: clear browser history, saved tabs, recent files and jump lists. Cookies only if you tick them.",
-    "Deeper cleaning: old setup leftovers in Temp, Windows logs, Check Disk fragments, the Steam client cache and deleted folders in the Recycle Bin.",
-    "Faster scans and a quicker start.",
-    "Your journey: levels, badges and a daily streak.",
+    "New: CleanPC now updates itself. New versions install quietly and CleanPC starts again.",
+    "New White Gold look for Premium: gold buttons, white-gold icons and titles.",
+    "Yearly plan: best value, save 42%.",
+    "Fixed: CleanPC no longer says it is busy when it is not.",
+    "New Privacy Clean and deeper cleaning.",
     "Premium is $2.89 a month or $19.90 a year."
   ]
 }
