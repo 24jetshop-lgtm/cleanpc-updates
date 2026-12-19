@@ -1,9 +1,11 @@
 {
-  "version": "18.29.0.0",
+  "version": "18.31.0.0",
   "notes": [
-    "Prices just dropped: Premium is now $2.89 a month or $19.90 a year",
-    "Premium Black is now the standard look for everyone",
-    "Also new: Space Finder, Premium Home dashboard and Scheduled tasks",
-    "Updating in the Microsoft Store? The Update button can take a minute to appear"
+    "New look: calmer, smoother and easier to read, with colour icons and gentle motion.",
+    "New Privacy Clean: clear browser history, saved tabs, recent files and jump lists. Cookies only if you tick them.",
+    "Deeper cleaning: old setup leftovers in Temp, Windows logs, Check Disk fragments, the Steam client cache and deleted folders in the Recycle Bin.",
+    "Faster scans and a quicker start.",
+    "Your journey: levels, badges and a daily streak.",
+    "Premium is $2.89 a month or $19.90 a year."
   ]
 }
