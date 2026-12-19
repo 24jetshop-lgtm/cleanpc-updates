@@ -1,10 +1,9 @@
 {
-  "version": "18.25.0.0",
+  "version": "18.28.0.0",
   "notes": [
-    "New: Space Finder shows the biggest files on all your drives",
-    "Premium Home dashboard with live CPU, memory and drive readings",
-    "New Premium Black look",
-    "Scheduled tasks: Quick, Regular or Deep clean on your days and time",
+    "Premium Black is now the standard look for everyone",
+    "Lower Premium price, see the Premium page",
+    "Small fixes",
     "Updating in the Microsoft Store? The Update button can take a minute to appear"
   ]
 }
