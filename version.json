@@ -1,11 +1,11 @@
 {
-  "version": "18.34.0.0",
+  "version": "18.35.0.0",
   "notes": [
-    "New tools: App updater, Battery health, Game library, Wi-Fi history, Boot time and a disk space forecast.",
-    "Smoother page changes.",
-    "A weekly report on Sundays.",
-    "A before-game check in Gaming mode.",
-    "CleanPC updates itself.",
-    "Premium is $2.89 a month or $19.90 a year."
+    "New: OneDrive Space Saver frees room by keeping old OneDrive files online only. Nothing is deleted.",
+    "New: Drive Health shows if a drive starts to fail, and warns you.",
+    "Buttons respond faster.",
+    "Fixed: Battery Health on desktop PCs, Wi-Fi history with Location off, and Startup time.",
+    "Premium is a set price: $2.89 a month. Or $19.90 a year through 31 Dec.",
+    "New: CleanPC Shields antivirus is included in Premium at no extra cost."
   ]
 }
