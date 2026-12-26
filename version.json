@@ -1,10 +1,16 @@
 {
-  "version": "18.40.0.0",
+  "version": "18.43.0.0",
   "notes": [
-    "To update now: open the Microsoft Store, click Library, then Get updates.",
-    "After a cleanup, CleanPC may ask once for an optional rating in the Microsoft Store. You can dismiss it.",
-    "Deep Clean shows what it finds on your PC for free.",
-    "CleanPC Premium also unlocks CleanPC Shields, our antivirus, at no extra cost.",
-    "Also in recent updates: OneDrive Space Saver, Drive Health and more reliable updates."
-  ]
+    "Close the window during a scan and it keeps going. Open CleanPC again to see how far it is.",
+    "What a scan found is kept for a day, even if you quit CleanPC or restart your PC.",
+    "Fixed: CleanPC did not notice when the Microsoft Store had an update.",
+    "New: Game Ready Check shows if your PC has TPM 2.0 and Secure Boot on, which some online games need.",
+    "Deep Clean looks for duplicate files faster."
+  ],
+  "message": {
+    "id": "update-18.43",
+    "title": "CleanPC 18.43 is out",
+    "text": "Scans now keep going when you close the window, and what they find is kept for a day. To update: open the Microsoft Store, click Library, then Get updates. Please do it by hand this time, because older versions could miss new updates. This version fixes that. Already on 18.43? Then you are all set.",
+    "link": "https://apps.microsoft.com/detail/9PBJD9JC07HL"
+  }
 }
