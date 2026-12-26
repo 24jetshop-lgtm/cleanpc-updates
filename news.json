@@ -1,3 +1,13 @@
 {
-  "news": []
+  "news": [
+    {
+      "id": "shields-1.0.11",
+      "apps": ["shields"],
+      "title": "CleanPC Shields 1.0.11 is out",
+      "text": "It can now update itself. To get there, update by hand one last time: press the button, then Update in the Microsoft Store. Already on 1.0.11? Then you are all set.",
+      "open": "shields",
+      "from": "2026-12-26",
+      "until": "2027-01-31"
+    }
+  ]
 }
