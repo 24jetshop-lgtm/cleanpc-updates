@@ -1,6 +1,8 @@
 {
-  "version": "18.43.0.0",
+  "version": "18.44.0.0",
   "notes": [
+    "The tools under Free up space are now part of Premium: Space Finder, Duplicate Hunter, Make Room, Storage Map and more.",
+    "Quick Clean, Browser Clean and uninstalling apps stay free.",
     "Close the window during a scan and it keeps going. Open CleanPC again to see how far it is.",
     "What a scan found is kept for a day, even if you quit CleanPC or restart your PC.",
     "Fixed: CleanPC did not notice when the Microsoft Store had an update.",
