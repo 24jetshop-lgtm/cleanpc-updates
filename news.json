@@ -14,18 +14,6 @@
       "icon": "🚀"
     },
     {
-      "id": "new-year-2027",
-      "apps": [
-        "cleanpc 20"
-      ],
-      "title": "Happy New Year!",
-      "text": "2027 is here, and we got you something. You have a free Premium token!",
-      "look": "newyear",
-      "gift": "token",
-      "from": "2027-01-01",
-      "until": "2027-01-31"
-    },
-    {
       "id": "shields-1.0.11",
       "apps": [
         "shields"
