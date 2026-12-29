@@ -1,14 +1,14 @@
 {
-  "version": "18.45.0.0",
+  "version": "20.0.2.0",
   "notes": [
-    "CleanPC now installs a new version when you open it. It closes for a moment and opens again by itself.",
-    "The tools under Free up space are now part of Premium: Space Finder, Duplicate Hunter, Make Room, Storage Map and more.",
-    "Quick Clean, Browser Clean and uninstalling apps stay free.",
-    "Close the window during a scan and it keeps going. Open CleanPC again to see how far it is.",
-    "What a scan found is kept for a day, even if you quit CleanPC or restart your PC.",
-    "Fixed: CleanPC could close right after you opened it and come back hidden by the clock.",
-    "New: Game Ready Check shows if your PC has TPM 2.0 and Secure Boot on, which some online games need.",
-    "Deep Clean looks for duplicate files faster."
+    "CleanPC got a makeover: new look, new front page, new menu and a new name, CleanPC Studio Elite.",
+    "See how much trash your PC makes in a week. Then take it out.",
+    "Your PC card: your parts, your level and what you cleaned, on one card. Copy it and show your friends.",
+    "Achievements has its own page, with levels, badges and missions.",
+    "Premium tokens: finish a hard mission or reach a top level, and open one Premium tool for 24 hours.",
+    "Invite a friend who is new to CleanPC. Your friend gets a token, you get 3 months of Premium for free. Until 31 March 2027.",
+    "CleanPC starts with Windows and waits by the clock. You can switch that off in Settings.",
+    "CleanPC remembers your level, tokens and settings if you delete it and come back. You can switch that off too."
   ],
   "message": {
     "id": "shields-free",

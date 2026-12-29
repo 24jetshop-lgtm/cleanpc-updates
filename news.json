@@ -1,8 +1,35 @@
 {
   "news": [
     {
+      "id": "studio-elite-revamp",
+      "apps": [
+        "cleanpc"
+      ],
+      "title": "Big update: everyone needs the new CleanPC",
+      "text": "CleanPC got a makeover: new look, new front page, new name. The old one gets no more fixes. Press the button, then Update. Does it say Studio Elite at the top? Then you already have it.",
+      "open": "cleanpc",
+      "from": "2026-12-29",
+      "until": "2027-01-31",
+      "look": "party",
+      "icon": "🚀"
+    },
+    {
+      "id": "new-year-2027",
+      "apps": [
+        "cleanpc 20"
+      ],
+      "title": "Happy New Year!",
+      "text": "2027 is here, and we got you something. You have a free Premium token!",
+      "look": "newyear",
+      "gift": "token",
+      "from": "2027-01-01",
+      "until": "2027-01-31"
+    },
+    {
       "id": "shields-1.0.11",
-      "apps": ["shields"],
+      "apps": [
+        "shields"
+      ],
       "title": "CleanPC Shields 1.0.11 is out",
       "text": "It can now update itself. To get there, update by hand one last time: press the button, then Update in the Microsoft Store. Already on 1.0.11? Then you are all set.",
       "open": "shields",
