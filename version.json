@@ -11,9 +11,9 @@
     "Deep Clean looks for duplicate files faster."
   ],
   "message": {
-    "id": "update-18.43",
-    "title": "CleanPC 18.43 is out",
-    "text": "Scans now keep going when you close the window, and what they find is kept for a day. To update: open the Microsoft Store, click Library, then Get updates. Please do it by hand this time, because older versions could miss new updates. This version fixes that. Already on 18.43? Then you are all set.",
-    "link": "https://apps.microsoft.com/detail/9PBJD9JC07HL"
+    "id": "shields-free",
+    "title": "Our antivirus protects you for free",
+    "text": "Meet CleanPC Shields. Free, with no trial and no account:\n\n• Live virus defence: checks new files as they arrive\n• Behavior Shield: watches for programs that act like malware\n• Web Shield: warns about downloads from bad sites\n• Ransomware Shield: raises the alarm if your files are being locked\n• Virus scans: quick, full and USB\n• Scam check for links and messages\n\nIt works next to Windows Security. Premium only adds extras, like scheduled scans.",
+    "link": "https://apps.microsoft.com/detail/9PN500J400H4"
   }
 }
