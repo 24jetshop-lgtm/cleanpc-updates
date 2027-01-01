@@ -14,6 +14,25 @@
       "icon": "🚀"
     },
     {
+      "id": "new-year-2027",
+      "apps": [
+        "cleanpc 20.0.3"
+      ],
+      "look": "newyear",
+      "icon": "🎆",
+      "title": "Happy New Year!",
+      "text": "2027 is here, and we got you something: one free Premium clean!",
+      "list": [
+        "Deep Clean, Make Room and more: you pick which one",
+        "Look first. It is only used when you clean",
+        "It waits under Achievements until then"
+      ],
+      "gift": "token",
+      "button": "Pick my clean",
+      "from": "2027-01-01",
+      "until": "2027-01-31"
+    },
+    {
       "id": "shields-1.0.11",
       "apps": [
         "shields"
