@@ -1,14 +1,14 @@
 {
-  "version": "20.1.0.0",
+  "version": "20.1.1.0",
   "notes": [
-    "A calm new look for the whole app: solid blue, and easy to read.",
-    "A new icon to match, in the Start menu, on the taskbar and by the clock.",
-    "Want another look? The themes are in Settings.",
-    "See how much trash your PC makes in a week. Then take it out.",
+    "Pages open right away, without sliding or jumping. Pop-ups close softly.",
+    "One thin loading bar, the same everywhere.",
+    "Updates install by themselves while the CleanPC window is closed.",
+    "Premium tokens are now called keys. One key opens one Premium clean, and it is only used when you clean.",
+    "Fixed: the App Updater page that kept redrawing itself, some colours in Settings, and CleanPC starting twice with Windows.",
+    "A calm look for the whole app: solid blue, and easy to read. The other themes are in Settings.",
     "Your PC card: your parts, your level and what you cleaned, on one card. Copy it and show your friends.",
-    "Achievements has its own page, with levels, badges and missions.",
-    "Premium tokens: finish a hard mission or reach a top level, and get one Premium clean of your choice. A token is only used when you clean.",
-    "Invite a friend who is new to CleanPC. Your friend gets a token, you get 3 months of Premium for free. Until 31 March 2027."
+    "Invite a friend who is new to CleanPC. Your friend gets a key, you get 3 months of Premium for free. Until 31 March 2027."
   ],
   "message": {
     "id": "shields-free",
