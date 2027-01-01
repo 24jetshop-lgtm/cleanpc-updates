@@ -1,9 +1,9 @@
 {
-  "version": "20.1.1.0",
+  "version": "20.1.2.0",
   "notes": [
+    "CleanPC opens right away and never stops for an update. Updates install by themselves while the window is closed.",
     "Pages open right away, without sliding or jumping. Pop-ups close softly.",
     "One thin loading bar, the same everywhere.",
-    "Updates install by themselves while the CleanPC window is closed.",
     "Premium tokens are now called keys. One key opens one Premium clean, and it is only used when you clean.",
     "Fixed: the App Updater page that kept redrawing itself, some colours in Settings, and CleanPC starting twice with Windows.",
     "A calm look for the whole app: solid blue, and easy to read. The other themes are in Settings.",
